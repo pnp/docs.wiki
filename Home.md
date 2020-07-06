@@ -4,13 +4,13 @@
 
 We believe that, by working together outside the bounds of our respective organizations, roles, or daily work, we can all learn more and perform better than if we stayed isolated or focused only on our own work. This initiative is not about any one person or group of people: it is about improving things for the greater good. That's why the mission of Microsoft 365 PnP is "Learn, Reuse, Share." 
 
-This document represents the "manifesto" of Microsoft 365 PnP, and anybody contributing to or being a part of Microsoft 365 PnP should be aware of and agree on its content. 
+This document represents the "manifesto" of Microsoft 365 PnP, and anybody contributing to or being a part of Microsoft 365 PnP should be aware of and agree on its content.
 
 ## Microsoft 365 PnP General Rules  
 
 To ensure the Microsoft 365 PnP initiative is optimally effective, we have established a set of definitions and general rules. All members of the Microsoft 365 PnP initiative – in any role – are expected to know these definitions and to adhere to these rules for the good of the community.  
 
-1. **PnP Goods** are all the knowledge, content, articles, videos, samples, etc. produced and shared by the community for the community under the Microsoft 365 PnP umbrella. 
+1. **PnP Goods** are all the knowledge, content, articles, videos, samples, etc. produced and shared by the community for the community under the Microsoft 365 PnP umbrella.
 
 1. **PnP Assets** are the GitHub repositories, the source code of projects and code samples, the videos and video channels (YouTube, etc.), the official blogs, the conference calls, etc. used by Microsoft 365 PnP to share its goods. 
 
