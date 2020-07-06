@@ -69,7 +69,7 @@ This is the current list of “PnP Team” and “PnP Steering Group” members:
 - [Eric Overfield](https://twitter.com/EricOverfield) (PixelMill) 
 - [Franck Cornu](https://twitter.com/FranckCornu) (aequos) 
 - [Garry Trinder](https://twitter.com/garrytrinder) (CPS) 
-- [Hugo Bernier](https://twitter.com/bernierh) (Point Alliance) 
+- [Hugo Bernier](https://twitter.com/bernierh) (Tahoe Ninjas) 
 - [Julie Turner](https://twitter.com/jfj1997) (Sympraxis Consulting) 
 - [Laura Kokkarinen](https://twitter.com/LauraKokkarinen) (Sulava) 
 - [Marc D. Anderson](https://twitter.com/sympmarc) (Sympraxis Consulting) 
