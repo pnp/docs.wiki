@@ -2,7 +2,7 @@
 
 ### Goals
 
-Explain enough about to project to ensure someone who has never heard of it can understand it
+Explain enough about the project to ensure someone who has never heard of it can understand it.
 
 ### Questions to answer
 
