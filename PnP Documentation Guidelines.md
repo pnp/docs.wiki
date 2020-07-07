@@ -1,5 +1,3 @@
-# PnP Documentation Guidelines
-
 ## Home (landing) page
 
 ### Goals
