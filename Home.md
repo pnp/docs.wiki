@@ -91,4 +91,4 @@ This is the current list of “PnP Team” and “PnP Steering Group” members:
 - Paolo Pialorsi (PiaSys.com) 
 - Patrick Rodgers (Microsoft) 
 - Vesa Juvonen (Microsoft) 
-- Waldek Mastykarz (Rencore) 
+- Waldek Mastykarz (Microsoft) 
