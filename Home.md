@@ -56,7 +56,8 @@ This is the current list of “PnP Team” and “PnP Steering Group” members:
 
 ### PnP Team Members 2020 
 
-- [Alex Terentiev](https://twitter.com/alexaterentiev) (SharePointlist) 
+- [Albert-Jan Schot](https://twitter.com/appieschot) (Portiva) 
+- [Alex Terentiev](https://twitter.com/alexaterentiev) (SharePointalist) 
 - [Andrew Connell](https://twitter.com/andrewconnell) (Voitanos) 
 - [Andrew Koltyakov](https://twitter.com/andrewkoltyakov) (Arvo Systems) 
 - [Beau Cameron](https://twitter.com/Beau__Cameron) (Aerie) 
@@ -67,21 +68,26 @@ This is the current list of “PnP Team” and “PnP Steering Group” members:
 - [Elio Struyf](https://twitter.com/eliostruyf) (Valo Intranet) 
 - [Erwin van Hunen](https://twitter.com/erwinvanhunen) (Valo Intranet) 
 - [Eric Overfield](https://twitter.com/EricOverfield) (PixelMill) 
-- [Franck Cornu](https://twitter.com/FranckCornu) (aequos) 
 - [Garry Trinder](https://twitter.com/garrytrinder) (CPS) 
 - [Hugo Bernier](https://twitter.com/bernierh) (Tahoe Ninjas) 
 - [Julie Turner](https://twitter.com/jfj1997) (Sympraxis Consulting) 
+- [Koen Zomers](https://twitter.com/koenzomers) (Microsoft) 
 - [Laura Kokkarinen](https://twitter.com/LauraKokkarinen) (Sulava) 
+- [Luise Freese](https://twitter.com/LuiseFreese) (M365 Princess) 
 - [Marc D. Anderson](https://twitter.com/sympmarc) (Sympraxis Consulting) 
 - [Mikael Svenson](https://twitter.com/mikaelsvenson) (Microsoft) 
 - [Paolo Pialorsi](https://twitter.com/PaoloPia) (PiaSys.com) 
+- [Rabia Williams](https://twitter.com/williamsrabia) (Microsoft) 
 - [Patrick Rodgers](https://twitter.com/mediocrebowler) (Microsoft) 
+- [Paul Bullock](https://twitter.com/pkbullock) (CaPa Creative) 
 - [Radi Atanassov](https://twitter.com/RadiAtanassov) (OneBit Software) 
+- [Sébastien Levert](https://twitter.com/sebastienlevert) (Microsoft) 
 - [Stefan Bauer](https://twitter.com/StfBauer) (N8D) 
 - [Velin Georgiev](https://twitter.com/VelinGeorgiev) (Pramerica) 
 - [Vesa Juvonen](https://twitter.com/vesajuvonen) (Microsoft) 
-- [Waldek Mastykarz](https://twitter.com/waldekm) (Rencore) 
+- [Waldek Mastykarz](https://twitter.com/waldekm) (Microsoft) 
 - [Wictor Wilén](https://twitter.com/wictor) (Avanade) 
+- [Yannick Plenevaux](https://twitter.com/yp_code) (PVX Solutions) 
 
 ### PnP Steering Group Members 2020  
 
