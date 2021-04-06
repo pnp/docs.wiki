@@ -54,7 +54,7 @@ There are few rules members of the community must adhere to in order to be a par
 
 This is the current list of “PnP Team” and “PnP Steering Group” members: 
 
-### PnP Team Members 2020 
+### PnP Team Members 2021
 
 - [Albert-Jan Schot](https://twitter.com/appieschot) (Portiva) 
 - [Alex Terentiev](https://twitter.com/alexaterentiev) (SharePointalist) 
@@ -80,7 +80,6 @@ This is the current list of “PnP Team” and “PnP Steering Group” members:
 - [Rabia Williams](https://twitter.com/williamsrabia) (Microsoft) 
 - [Patrick Rodgers](https://twitter.com/mediocrebowler) (Microsoft) 
 - [Paul Bullock](https://twitter.com/pkbullock) (CaPa Creative) 
-- [Radi Atanassov](https://twitter.com/RadiAtanassov) (OneBit Software) 
 - [Sébastien Levert](https://twitter.com/sebastienlevert) (Microsoft) 
 - [Stefan Bauer](https://twitter.com/StfBauer) (N8D) 
 - [Velin Georgiev](https://twitter.com/VelinGeorgiev) (Pramerica) 
@@ -89,7 +88,7 @@ This is the current list of “PnP Team” and “PnP Steering Group” members:
 - [Wictor Wilén](https://twitter.com/wictor) (Avanade) 
 - [Yannick Plenevaux](https://twitter.com/yp_code) (PVX Solutions) 
 
-### PnP Steering Group Members 2020  
+### PnP Steering Group Members 2021
 
 - Bert Jansen (Microsoft) 
 - Erwin van Hunen (Valo Intranet) 
