@@ -57,7 +57,7 @@ This is the current list of “PnP Team” and “PnP Steering Group” members:
 ### PnP Team Members 2021
 
 - [Albert-Jan Schot](https://twitter.com/appieschot) (Portiva) 
-- [Alex Terentiev](https://twitter.com/alexaterentiev) (SharePointalist) 
+- [Alex Terentiev](https://twitter.com/alexaterentiev) (Microsoft) 
 - [Andrew Connell](https://twitter.com/andrewconnell) (Voitanos) 
 - [Andrew Koltyakov](https://twitter.com/andrewkoltyakov) (Arvo Systems) 
 - [April Dunnam](https://twitter.com/aprildunnam) (Microsoft) 
