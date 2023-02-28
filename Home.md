@@ -54,9 +54,9 @@ There are few rules members of the community must adhere to in order to be a par
 
 This is the current list of “PnP Team” and “PnP Steering Group” members: 
 
-### PnP Team Members 2022
+### PnP Team Members 2023
 
-- [Albert-Jan Schot](https://twitter.com/appieschot) (Portiva) 
+- [Albert-Jan Schot](https://twitter.com/appieschot) (BLIS.digital) 
 - [Alex Terentiev](https://twitter.com/alexaterentiev) (Microsoft) 
 - [Andrew Connell](https://twitter.com/andrewconnell) (Voitanos) 
 - [Andrew Koltyakov](https://twitter.com/andrewkoltyakov) (Arvo Systems) 
@@ -72,10 +72,10 @@ This is the current list of “PnP Team” and “PnP Steering Group” members:
 - [Derek Cash-Peterson](https://twitter.com/spdcp) (Sympraxis Consulting)
 - [Emily Mancini](https://twitter.com/EEMancini) (Sympraxis Consulting) 
 - [Elio Struyf](https://twitter.com/eliostruyf) (Struyf Consulting) 
-- [Erwin van Hunen](https://twitter.com/erwinvanhunen) (Valo Solutions) 
+- [Erwin van Hunen](https://twitter.com/erwinvanhunen) 
 - [Fabio Franzini](https://twitter.com/franzinifabio) (Apvee Solutions)
 - [Eric Overfield](https://twitter.com/EricOverfield) (PixelMill) 
-- [Garry Trinder](https://twitter.com/garrytrinder) (CPS) 
+- [Garry Trinder](https://twitter.com/garrytrinder) (Microsoft) 
 - [Gautam Sheth](https://twitter.com/gautamdsheth) (Valo Intranet) 
 - [Geetha Sivasailam](https://twitter.com/GSiVed) (Artis Consulting)
 - [Hugo Bernier](https://twitter.com/bernierh) (Microsoft) 
@@ -100,17 +100,15 @@ This is the current list of “PnP Team” and “PnP Steering Group” members:
 - [Stephan Bisser](https://twitter.com/stephanbisser) (Solvion) 
 - [Tetsuya Kawahara](https://twitter.com/techan_k) 
 - [Thomas Gölles](https://twitter.com/thomyg) (Solvion)
-- [Velin Georgiev](https://twitter.com/VelinGeorgiev) (Pramerica) 
 - [Veronique Lengelle](https://twitter.com/veronicageek) (CPS) 
 - [Vesa Juvonen](https://twitter.com/vesajuvonen) (Microsoft) 
 - [Waldek Mastykarz](https://twitter.com/waldekm) (Microsoft) 
 - [Wictor Wilén](https://twitter.com/wictor) (Microsoft) 
-- [Yannick Plenevaux](https://twitter.com/yp_code) (PVX Solutions) 
 
-### PnP Steering Group Members 2022
+### PnP Steering Group Members 2023
 
 - Bert Jansen (Microsoft) 
-- Erwin van Hunen (Valo Intranet) 
+- Erwin van Hunen
 - Mikael Svenson (Microsoft)  
 - Paolo Pialorsi (PiaSys.com) 
 - Patrick Rodgers (Microsoft) 
